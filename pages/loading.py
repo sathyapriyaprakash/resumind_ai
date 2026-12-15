@@ -14,7 +14,7 @@ def render():
     st.info("Please wait while Gemini AI analyzes your resume.")
 
     try:
-        with st.spinner("Processing your resume..."):
+        with st.spinner("Processing  resume..."):
 
             # Check uploaded resume
             resume_path = st.session_state.get("resume_path")
