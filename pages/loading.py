@@ -11,7 +11,7 @@ def render():
         unsafe_allow_html=True
     )
 
-    st.info("Please wait while Gemini AI analyzes your resume.")
+    st.info("Please wait while Gemini AI analyzes  resume.")
 
     try:
         with st.spinner("Processing your resume..."):
