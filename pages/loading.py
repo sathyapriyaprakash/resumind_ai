@@ -7,7 +7,7 @@ from services.resume_service import process_resume
 def render():
 
     st.markdown(
-        "<h2 class='text-gradient'>AI is analyzing profile...</h2>",
+        "<h2 class='text-gradient'>AI is analyzing your profile...</h2>",
         unsafe_allow_html=True
     )
 
